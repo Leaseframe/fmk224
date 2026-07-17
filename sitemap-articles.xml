@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- ====== CATÉGORIE : ACTUALITÉS ====== -->
+  
+  <url>
+    <loc>https://www.fmk224.net/article/actualites-1</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>FMK 224 TV</news:name>
+        <news:language>fr</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-17T10:00:00+00:00</news:publication_date>
+      <news:title>Titre de l'article d'actualité</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://www.fmk224.net/images/actu-1.jpg</image:loc>
+      <image:caption>Description de l'image d'actualité</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/actualites-2</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>FMK 224 TV</news:name>
+        <news:language>fr</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-16T14:30:00+00:00</news:publication_date>
+      <news:title>Deuxième article d'actualité</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/actualites-3</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/actualites-4</loc>
+    <lastmod>2026-07-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ====== CATÉGORIE : SPORT ====== -->
+  
+  <url>
+    <loc>https://www.fmk224.net/article/sport-1</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+    <news:news>
+      <news:publication>
+        <news:name>FMK 224 TV</news:name>
+        <news:language>fr</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-17T09:00:00+00:00</news:publication_date>
+      <news:title>Article sportif - Football Guinéen</news:title>
+    </news:news>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/sport-2</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/sport-3</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ====== CATÉGORIE : SANTÉ ====== -->
+  
+  <url>
+    <loc>https://www.fmk224.net/article/sante-1</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/sante-2</loc>
+    <lastmod>2026-07-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/sante-3</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ====== CATÉGORIE : MINES ====== -->
+  
+  <url>
+    <loc>https://www.fmk224.net/article/mines-1</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/mines-2</loc>
+    <lastmod>2026-07-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/mines-3</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ====== CATÉGORIE : ÉDUCATION ====== -->
+  
+  <url>
+    <loc>https://www.fmk224.net/article/education-1</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/education-2</loc>
+    <lastmod>2026-07-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ====== CATÉGORIE : CULTURE ====== -->
+  
+  <url>
+    <loc>https://www.fmk224.net/article/culture-1</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/culture-2</loc>
+    <lastmod>2026-07-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ====== CATÉGORIE : DIVERS ====== -->
+  
+  <url>
+    <loc>https://www.fmk224.net/article/divers-1</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://www.fmk224.net/article/divers-2</loc>
+    <lastmod>2026-07-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

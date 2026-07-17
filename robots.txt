@@ -1,0 +1,38 @@
+# Robots.txt pour FMK 224 TV
+# https://www.fmk224.net/robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+Disallow: /modules/
+Disallow: /templates/
+Disallow: /tmp/
+Disallow: /logs/
+Disallow: /*?*
+Disallow: /?s=*
+Disallow: /search/
+
+# Sitemaps
+Sitemap: https://www.fmk224.net/sitemap.xml
+
+# Crawl-delay pour les robots moins rapides
+Crawl-delay: 1
+
+# Robots spécifiques
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0.5
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Yandex
+Allow: /
+Crawl-delay: 1
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 1
